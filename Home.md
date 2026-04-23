@@ -1,6 +1,7 @@
 Item
 
 - [ ] doesn't update after some BLE recv
+  - after reroute ?
 - [ ] battery
   - [ ] pwr button
 - [ ] color clean up
