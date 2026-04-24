@@ -13,4 +13,4 @@ Item
 - [ ] model detection: sh8601 or co5300 (or original st7789)
 
 Android
-- [ ] remove pict for external display use
+- [x] remove pict for external display use
