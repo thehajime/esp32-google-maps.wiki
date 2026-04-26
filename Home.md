@@ -3,15 +3,17 @@ Item
 - [x] doesn't update after some BLE recv
   - after reroute ? => after `lv_img_set_zoom(imgTbtIcon, 256*4);` upon icon recieve
   - fixed by zooming only `*3`
-- [ ] battery
+- [x] battery operation
+  - [x] battery status
+- [x] power button (to reset (for debug))
 - [x] color clean up
-- [ ] font clean up, size up to 6
+- [x] font clean up, size up to 64
 - [x] increase fonts
-- [ ] case fit
-  - [ ] case adapter mount, glue ?
+- [x] case fit
+  - [x] case adapter mount, glue ?
+  - [ ] switch button for PWR button
 - [ ] model detection: sh8601 or co5300 (or original st7789)
-- [ ] battery statue
-- [ ] button to reset (for debug)
+- [ ] rotation_0 doesn't work
 
 Android
 - [x] remove pict for external display use
