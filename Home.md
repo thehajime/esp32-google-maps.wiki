@@ -8,6 +8,7 @@ Item
 - [x] power button (to reset (for debug))
 - [x] color clean up
 - [x] font clean up, size up to 64
+  - [ ] 64 is memory greedy, getting hung w/ that.. 48 should be..
 - [x] increase fonts
 - [x] case fit
   - [x] case adapter mount, glue ?
