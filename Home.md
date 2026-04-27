@@ -16,6 +16,8 @@ Item
 - [ ] model detection: sh8601 or co5300 (or original st7789)
 - [ ] rotation_0 doesn't work
 - [ ] unstable navi info display (other labels are updated)
+- [ ] flush on events
+- [ ] invert display
 
 Android
 - [x] remove pict for external display use
