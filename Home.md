@@ -18,6 +18,7 @@ Item
 - [ ] unstable navi info display (other labels are updated)
 - [x] invert display
   - [x] flash on events
+- [ ] test OTA
 
 Android
 - [x] remove pict for external display use
