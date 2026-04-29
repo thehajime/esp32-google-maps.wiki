@@ -22,5 +22,6 @@ Item
 - [ ] soft reset, power off
 - [ ] charge status icon
 
+- [ ] final stat
 Android
 - [x] remove pict for external display use
