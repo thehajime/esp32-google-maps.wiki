@@ -24,7 +24,6 @@ Item
 - [ ] remove nextroaddesc 
 - [ ] simplify eta
 - [ ] revert boot splash screen
-
 - [ ] final stat
 Android
 - [x] remove pict for external display use
