@@ -21,8 +21,8 @@ Item
 - [ ] test OTA
 - [ ] soft reset, power off
 - [ ] charge status icon
-- [ ] remove nextroaddesc 
-- [ ] simplify eta
+- [x] remove nextroaddesc 
+- [x] simplify eta
 - [ ] revert boot splash screen
 - [ ] final stat
 
