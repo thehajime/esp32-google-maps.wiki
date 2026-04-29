@@ -20,6 +20,7 @@ Item
   - [x] flash on events
 - [ ] test OTA
 - [ ] soft reset, power off
+- [ ] charge status icon
 
 Android
 - [x] remove pict for external display use
