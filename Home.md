@@ -13,7 +13,7 @@ Item
 - [x] case fit
   - [x] case adapter mount, glue ?
   - [ ] switch button for PWR button
-- [ ] model detection: sh8601 or co5300 (or original st7789)
+- [x] model detection: sh8601 or co5300 (or original st7789)
 - [x] rotation_0 doesn't work
 - [ ] unstable navi info display (other labels are updated)
 - [x] invert display
