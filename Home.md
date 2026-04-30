@@ -19,7 +19,8 @@ Item
 - [x] invert display
   - [x] flash on events
 - [ ] test OTA
-- [x] ~~soft reset~~, ~~power off~~=>deep sleep
+- [x] ~~soft reset~~
+- [ ] ~~power off~~=>deep sleep
 - [ ] charge status icon
 - [x] remove nextroaddesc 
 - [x] simplify eta
