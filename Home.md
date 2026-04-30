@@ -26,6 +26,7 @@ Item
 - [x] simplify eta
 - [ ] revert boot splash screen
 - [ ] final stat
+- [ ] lvgl hung issue (large memory?)
 
 Android
 - [x] remove pict for external display use
